@@ -1,8 +1,11 @@
 import pkg from "../../../package.json" with { type: "json" };
 
 // App configuration
+// Đổi thương hiệu hiển thị (Center AI Router) — GIỮ NGUYÊN GITHUB_CONFIG/UPDATER_CONFIG bên
+// dưới trỏ đúng về decolua/9router thật, vì đó là cơ chế tự check bản cập nhật thật từ
+// upstream (đúng yêu cầu: đổi giao diện nhưng vẫn cập nhật theo bản gốc được).
 export const APP_CONFIG = {
-  name: "9Router Proxy",
+  name: "Center AI Router",
   description: "AI Infrastructure Management",
   version: pkg.version,
 };
